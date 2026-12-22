@@ -1,0 +1,21 @@
+name: Gia Đình Vịt Smart Home 2.0
+version: "3.0.0"
+slug: gdv_dashboard
+description: Cài đặt 7 dashboard riêng và sơ đồ 3D V3
+arch:
+  - amd64
+  - aarch64
+startup: once
+boot: manual_only
+init: false
+map:
+  - type: homeassistant_config
+    read_only: false
+  - type: media
+    read_only: false
+hassio_api: true
+hassio_role: homeassistant
+options:
+  restart_after_install: false
+schema:
+  restart_after_install: bool
