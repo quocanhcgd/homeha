@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "f01",
+    "name": "Đèn 4 · 1",
+    "kind": "downlight",
+    "room": 2,
+    "group": "4",
+    "p": [
+      0.527,
+      2.8,
+      -3.078
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f02",
+    "name": "Đèn 4 · 2",
+    "kind": "downlight",
+    "room": 2,
+    "group": "4",
+    "p": [
+      1.205,
+      2.8,
+      -4.219
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f03",
+    "name": "Đèn 4 · 3",
+    "kind": "downlight",
+    "room": 2,
+    "group": "4",
+    "p": [
+      1.205,
+      2.8,
+      -4.406
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f04",
+    "name": "Đèn 5 · 1",
+    "kind": "downlight",
+    "room": 2,
+    "group": "5",
+    "p": [
+      1.205,
+      2.8,
+      -3.078
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f05",
+    "name": "Đèn 5 · 2",
+    "kind": "downlight",
+    "room": 2,
+    "group": "5",
+    "p": [
+      1.205,
+      2.8,
+      -5.548
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f06",
+    "name": "Đèn 5 · 3",
+    "kind": "downlight",
+    "room": 2,
+    "group": "5",
+    "p": [
+      2.257,
+      2.8,
+      -3.078
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f07",
+    "name": "Đèn 5 · 4",
+    "kind": "downlight",
+    "room": 2,
+    "group": "5",
+    "p": [
+      3.31,
+      2.8,
+      -3.078
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f08",
+    "name": "Đèn 2 · 1",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      4.558,
+      2.8,
+      -1.892
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f09",
+    "name": "Đèn 2 · 2",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      5.664,
+      2.8,
+      -1.892
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f10",
+    "name": "Đèn 2 · 3",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      6.778,
+      2.8,
+      -1.892
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f11",
+    "name": "Đèn 2 · 4",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      4.558,
+      2.8,
+      -3.06
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f12",
+    "name": "Đèn 2 · 5",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      5.664,
+      2.8,
+      -3.06
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f13",
+    "name": "Đèn 2 · 6",
+    "kind": "downlight",
+    "room": 1,
+    "group": "2",
+    "p": [
+      6.778,
+      2.8,
+      -3.06
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f14",
+    "name": "Đèn 1 · 1",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      4.558,
+      2.8,
+      -4.219
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f15",
+    "name": "Đèn 1 · 2",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      4.558,
+      2.8,
+      -5.673
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f16",
+    "name": "Đèn 1 · 3",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      4.558,
+      2.8,
+      -7.117
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f17",
+    "name": "Đèn 1 · 4",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      5.664,
+      2.8,
+      -7.117
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f18",
+    "name": "Đèn 1 · 5",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      6.778,
+      2.8,
+      -4.219
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f19",
+    "name": "Đèn 1 · 6",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      6.778,
+      2.8,
+      -5.673
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f20",
+    "name": "Đèn 1 · 7",
+    "kind": "downlight",
+    "room": 0,
+    "group": "1",
+    "p": [
+      6.778,
+      2.8,
+      -7.117
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f21",
+    "name": "Đèn 6 · 1",
+    "kind": "downlight",
+    "room": 6,
+    "group": "6",
+    "p": [
+      0.733,
+      2.4,
+      -6.386
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f22",
+    "name": "Đèn 6 · 2",
+    "kind": "downlight",
+    "room": 6,
+    "group": "6",
+    "p": [
+      1.062,
+      2.4,
+      -7.367
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f23",
+    "name": "Đèn 6 · 3",
+    "kind": "downlight",
+    "room": 6,
+    "group": "6",
+    "p": [
+      1.41,
+      2.4,
+      -6.386
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f24",
+    "name": "Đèn 10 · 1",
+    "kind": "downlight",
+    "room": 5,
+    "group": "10",
+    "p": [
+      2.668,
+      2.4,
+      -6.734
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f25",
+    "name": "Đèn 10 · 2",
+    "kind": "downlight",
+    "room": 5,
+    "group": "10",
+    "p": [
+      3.747,
+      2.4,
+      -6.725
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f26",
+    "name": "Đèn 8 · 1",
+    "kind": "tube",
+    "room": 7,
+    "group": "8",
+    "p": [
+      1.294,
+      2.8,
+      -1.58
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f27",
+    "name": "Đèn 8 · 2",
+    "kind": "tube",
+    "room": 7,
+    "group": "8",
+    "p": [
+      2.641,
+      2.8,
+      -1.58
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f28",
+    "name": "Đèn 11 · 1",
+    "kind": "downlight",
+    "room": 3,
+    "group": "11",
+    "p": [
+      7.884,
+      2.8,
+      -3.773
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f29",
+    "name": "Đèn 11 · 2",
+    "kind": "downlight",
+    "room": 3,
+    "group": "11",
+    "p": [
+      8.856,
+      2.8,
+      -1.606
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f30",
+    "name": "Đèn 11 · 3",
+    "kind": "downlight",
+    "room": 3,
+    "group": "11",
+    "p": [
+      8.856,
+      2.8,
+      -2.498
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f31",
+    "name": "Đèn 11 · 4",
+    "kind": "downlight",
+    "room": 3,
+    "group": "11",
+    "p": [
+      8.856,
+      2.8,
+      -3.39
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f32",
+    "name": "Đèn 11 · 5",
+    "kind": "downlight",
+    "room": 3,
+    "group": "11",
+    "p": [
+      10.247,
+      2.8,
+      -3.39
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f33",
+    "name": "Đèn 14 · 1",
+    "kind": "downlight",
+    "room": 4,
+    "group": "14",
+    "p": [
+      7.786,
+      2.8,
+      -6.93
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f34",
+    "name": "Đèn 14 · 2",
+    "kind": "downlight",
+    "room": 4,
+    "group": "14",
+    "p": [
+      8.829,
+      2.8,
+      -6.93
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f35",
+    "name": "Đèn 14 · 3",
+    "kind": "downlight",
+    "room": 4,
+    "group": "14",
+    "p": [
+      9.882,
+      2.8,
+      -6.93
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f36",
+    "name": "Đèn 14 · 4",
+    "kind": "downlight",
+    "room": 4,
+    "group": "14",
+    "p": [
+      9.882,
+      2.8,
+      -6.003
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f37",
+    "name": "Đèn 14 · 5",
+    "kind": "downlight",
+    "room": 4,
+    "group": "14",
+    "p": [
+      9.882,
+      2.8,
+      -5.066
+    ],
+    "size": 0.075,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f38",
+    "name": "Quạt trần",
+    "kind": "fan",
+    "room": 0,
+    "group": "3",
+    "p": [
+      5.664,
+      2.65,
+      -5.673
+    ],
+    "size": 1.35,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f39",
+    "name": "Quạt trần",
+    "kind": "fan",
+    "room": 2,
+    "group": "5A",
+    "p": [
+      2.115,
+      2.65,
+      -4.308
+    ],
+    "size": 1.35,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f40",
+    "name": "Quạt trần",
+    "kind": "fan",
+    "room": 3,
+    "group": "12",
+    "p": [
+      9.596,
+      2.65,
+      -2.498
+    ],
+    "size": 1.35,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f41",
+    "name": "Quạt trần",
+    "kind": "fan",
+    "room": 4,
+    "group": "16",
+    "p": [
+      8.821,
+      2.65,
+      -6.003
+    ],
+    "size": 1.35,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f42",
+    "name": "Điều hòa cassette",
+    "kind": "cassette",
+    "room": 0,
+    "group": "AC-0",
+    "p": [
+      5.566,
+      2.62,
+      -4.219
+    ],
+    "size": 0.85,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-05"
+  },
+  {
+    "id": "f43",
+    "name": "Điều hòa treo tường",
+    "kind": "ac",
+    "room": 2,
+    "group": "AC-2",
+    "p": [
+      0.34,
+      2.62,
+      -3.078
+    ],
+    "size": 0.85,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-05"
+  },
+  {
+    "id": "f44",
+    "name": "Điều hòa treo tường",
+    "kind": "ac",
+    "room": 3,
+    "group": "AC-3",
+    "p": [
+      7.429,
+      2.62,
+      -3.773
+    ],
+    "size": 0.85,
+    "angle": 90,
+    "entity": "",
+    "source": "KT-05"
+  },
+  {
+    "id": "f45",
+    "name": "Điều hòa treo tường",
+    "kind": "ac",
+    "room": 4,
+    "group": "AC-4",
+    "p": [
+      7.429,
+      2.62,
+      -7.028
+    ],
+    "size": 0.85,
+    "angle": 90,
+    "entity": "",
+    "source": "KT-05"
+  },
+  {
+    "id": "f46",
+    "name": "Đèn sưởi",
+    "kind": "heater",
+    "room": 6,
+    "group": "7",
+    "p": [
+      1.062,
+      2.4,
+      -7.064
+    ],
+    "size": 0.3,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f47",
+    "name": "Đèn sưởi",
+    "kind": "heater",
+    "room": 5,
+    "group": "9",
+    "p": [
+      2.668,
+      2.4,
+      -7.046
+    ],
+    "size": 0.3,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-06"
+  },
+  {
+    "id": "f48",
+    "name": "Quạt thông gió",
+    "kind": "vent",
+    "room": 3,
+    "group": "13",
+    "p": [
+      10.443,
+      2.8,
+      -3.39
+    ],
+    "size": 0.15,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-09 (xấp xỉ)"
+  },
+  {
+    "id": "f49",
+    "name": "Quạt thông gió",
+    "kind": "vent",
+    "room": 4,
+    "group": "17",
+    "p": [
+      10.078,
+      2.8,
+      -6.93
+    ],
+    "size": 0.15,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-09 (xấp xỉ)"
+  },
+  {
+    "id": "f50",
+    "name": "Quạt thông gió",
+    "kind": "vent",
+    "room": 6,
+    "group": "7A",
+    "p": [
+      1.883,
+      2.4,
+      -7.875
+    ],
+    "size": 0.15,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-09 (xấp xỉ)"
+  },
+  {
+    "id": "f51",
+    "name": "Quạt thông gió",
+    "kind": "vent",
+    "room": 5,
+    "group": "9A",
+    "p": [
+      2.168,
+      2.4,
+      -7.385
+    ],
+    "size": 0.15,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-09 (xấp xỉ)"
+  },
+  {
+    "id": "f52",
+    "name": "LED dưới tủ bếp",
+    "kind": "led",
+    "room": 1,
+    "group": "LED-BEP",
+    "p": [
+      7.706,
+      1.14,
+      -2.092
+    ],
+    "size": 2.096,
+    "angle": 90,
+    "entity": "",
+    "source": "KT-09, cao độ nội thất dự kiến"
+  },
+  {
+    "id": "f53",
+    "name": "LED vách TV",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-TV",
+    "p": [
+      3.919,
+      1.1,
+      -5.167
+    ],
+    "size": 1.837,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f54",
+    "name": "LED chân tủ giày",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-GIAY",
+    "p": [
+      6.314,
+      0.12,
+      -7.423
+    ],
+    "size": 1.731,
+    "angle": 0,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f55",
+    "name": "LED bàn PC",
+    "kind": "led",
+    "room": 3,
+    "group": "LED-PC",
+    "p": [
+      8.146,
+      0.88,
+      -1.938
+    ],
+    "size": 1.731,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f56",
+    "name": "LED bàn học gái",
+    "kind": "led",
+    "room": 4,
+    "group": "LED-BAN-GAI",
+    "p": [
+      9.123,
+      0.89,
+      -4.641
+    ],
+    "size": 3.547,
+    "angle": 0,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f57",
+    "name": "LED hắt trần phòng gái",
+    "kind": "led",
+    "room": 4,
+    "group": "15",
+    "p": [
+      9.133,
+      2.77,
+      -4.585
+    ],
+    "size": 3.656,
+    "angle": 0,
+    "entity": "",
+    "source": "KT-09 / KT-06"
+  },
+  {
+    "id": "f58",
+    "name": "LED đầu giường Master",
+    "kind": "led",
+    "room": 2,
+    "group": "LED-MASTER",
+    "p": [
+      3.675,
+      0.92,
+      -4.434
+    ],
+    "size": 1.816,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f59",
+    "name": "LED tủ đồ con trai",
+    "kind": "led",
+    "room": 3,
+    "group": "LED-TU-TRAI",
+    "p": [
+      8.937,
+      1.45,
+      -4.067
+    ],
+    "size": 0.818,
+    "angle": 0,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f60",
+    "name": "LED tủ đồ con gái",
+    "kind": "led",
+    "room": 4,
+    "group": "LED-TU-GAI",
+    "p": [
+      7.838,
+      1.45,
+      -7.763
+    ],
+    "size": 0.637,
+    "angle": 0,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f61",
+    "name": "LED kệ kính 1",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-KINH",
+    "p": [
+      4.142,
+      0.54,
+      -3.749
+    ],
+    "size": 0.913,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f62",
+    "name": "LED kệ kính 2",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-KINH",
+    "p": [
+      4.142,
+      0.76,
+      -3.749
+    ],
+    "size": 0.913,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f63",
+    "name": "LED kệ kính 3",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-KINH",
+    "p": [
+      4.142,
+      0.98,
+      -3.749
+    ],
+    "size": 0.913,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  },
+  {
+    "id": "f64",
+    "name": "LED kệ kính 4",
+    "kind": "led",
+    "room": 0,
+    "group": "LED-KINH",
+    "p": [
+      4.142,
+      1.19,
+      -3.749
+    ],
+    "size": 0.913,
+    "angle": 90,
+    "entity": "",
+    "source": "Nội thất V5.1 / KT-04 (đối chiếu thi công)"
+  }
+]

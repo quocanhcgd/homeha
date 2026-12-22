@@ -1,0 +1,18 @@
+name: Gia Đình Vịt Smart Home V6
+version: "6.0.0"
+slug: gdv_twin
+description: Interactive 3D Digital Twin - trình biên tập thiết bị và chiếu sáng Mễ Trì
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+ingress: true
+ingress_port: 8099
+panel_admin: true
+panel_icon: mdi:floor-plan
+panel_title: Gia Đình Vịt · Digital Twin
+homeassistant_api: true
+options: {}
+schema: {}

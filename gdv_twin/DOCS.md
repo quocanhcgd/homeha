@@ -1,0 +1,8 @@
+# Sử dụng
+Cài ứng dụng Gia Đình Vịt Smart Home V6 trong kho hiện có, Start, Show in sidebar, Open Web UI. Yêu cầu HA OS/Supervised với Ingress và tài khoản quản trị. Ứng dụng kiểm tra ID người dùng Ingress với Core, không cho người không xác minh được truy cập. Không mở cổng LAN, không cần nhập token. Quyền Core API của app là quyền quản trị; ứng dụng giới hạn endpoint và lệnh, không cung cấp proxy tùy ý.
+
+Bật Chỉnh sửa bố trí, chọn phòng và thiết bị có sẵn. Tìm entity trong danh sách HA, gán cho đèn hoặc dùng Gán cho toàn bộ mạch, kiểm tra lại rồi Lưu bố trí. Có thể kéo điểm thiết bị (góc nhìn từ trên thuận lợi nhất), chỉnh tọa độ mét, cao độ, kích thước và góc; thêm/xóa vật thể. Bố trí lưu riêng tại /data/layout.json, không thay đổi configuration.yaml. Không gán khóa cửa hay thao tác an ninh qua app này. Gán nhầm nhóm có thể bật sai đèn, hãy kiểm tra từng mạch trước khi sử dụng.
+
+Mô phỏng đèn chưa gán chỉ thay đổi hình ảnh (không gửi lệnh). Đã gán entity thì đọc trạng thái thực khoảng 2,5 giây/lần; nếu mất kết nối sẽ không cho điều khiển. Điều khiển đèn/công tắc/quạt/điều hòa/rèm/tivi tùy khả năng entity; camera và cảm biến hiện trạng thái mà chưa xem video. Các thiết bị có thể thiếu tính năng, HA trả lỗi nếu không hỗ trợ. Không dùng dữ liệu mô phỏng để báo an ninh. Model WebGL, trình duyệt cần hỗ trợ; GPU thấp dùng ánh sáng theo phòng thay vì từng điểm. Cảnh 3D không phải bản vẽ thi công. Nhà mới vận hành độc lập trên HA cài app; dashboard tổng hợp hai nhà và model nhà Vòng chưa hoàn thành.
+
+Bản thử nghiệm đầu: kiểm tra cấu hình, cú pháp JS, các quy tắc xác thực/điều khiển và dữ liệu lưu cục bộ, chưa kiểm thử trực tiếp HA hoặc tablet thực.
