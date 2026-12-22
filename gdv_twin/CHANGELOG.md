@@ -1,3 +1,9 @@
+# 6.1.0 — Room Touch Controls
+- Chạm vào vùng sàn hoặc nhãn phòng để mở popup, có nút phòng lớn dự phòng ở cột bên.
+- Gộp vật thể chung entity hoặc mạch chưa gán thành một nhóm điều khiển; nút BẬT/TẮT, MỞ/DỪNG/ĐÓNG, preset và +/- thay cho thanh gạt.
+- Tách chế độ chỉnh sửa khỏi giao diện sử dụng thường ngày; không ghi đè bố trí đã lưu.
+- Giữ nguyên backend và mô hình V6.0, không mở thêm quyền.
+ 
 # 6.0.0
 - Tái sử dụng mô hình và góc nhìn V5.1.
 - 64 thiết bị dựng sẵn theo hồ sơ KT-05, KT-06, KT-09 và nội thất V5.1.
