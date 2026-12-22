@@ -1,0 +1,18 @@
+name: Gia Đình Vịt Live 3D
+version: "5.1.0"
+slug: gdv_live3d
+description: Dashboard 3D tương tác với ánh sáng độc lập mỗi phòng
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+ingress: true
+ingress_port: 8099
+ingress_panel: true
+panel_icon: mdi:floor-plan
+panel_title: Gia Đình Vịt · Live 3D
+panel_admin: true
+options: {}
+schema: {}
