@@ -12,3 +12,6 @@ Chạm vào tên phòng hoặc vùng sàn trên mô hình để mở bảng thi�
 
 ## V6.1.1 — Gán thiết bị thật
 Mở ứng dụng trong Home Assistant, xem trạng thái **HA online** cùng số entity. Nhấn phòng → Gán thiết bị HA / Đổi liên kết HA trên thẻ → tìm tên hoặc entity_id → chọn entity → Lưu liên kết thiết bị này hoặc Gán và lưu cho toàn bộ mạch (cùng phòng). Nếu đang có chỉnh sửa bố trí khác, ứng dụng hỏi xác nhận trước khi lưu cùng. Danh sách lọc theo loại tương thích, ví dụ đèn nhận cả light.* và switch.*. Trong demo/offline không lưu được liên kết thực. Bấm Làm mới kết nối HA, xem thông báo lỗi cụ thể; khi cần báo lỗi, gửi ảnh vùng trạng thái và log của add-on (không gửi token). Giữ nguyên quyền Ingress, cấu hình và dữ liệu hiện có.
+
+## V6.1.2 — Đèn dimmer, RGB và nhiệt độ màu
+Mở phòng, chọn thẻ đèn đã gán entity `light.*`. Dựa vào supported_color_modes, giao diện tự hiện nút độ sáng 10–100% và ±5%, màu RGB (chọn nhanh hoặc tùy ý + Áp dụng), nhiệt độ màu Kelvin trong dải thiết bị khai báo và hiệu ứng trong effect_list nếu có. Chọn độ sáng/màu/hiệu ứng khi đèn đang tắt sẽ bật đèn. Entity switch.* chỉ bật/tắt; cần gán đúng light.* từ HA để chỉnh màu/dimmer. Nếu HA chỉ công bố bật/tắt, ứng dụng không giả lập chức năng không có. Màu hiện tại trên thẻ lấy từ HA; mô hình 3D vẫn dùng chiếu sáng chung hiện có, chưa mô phỏng màu RGB từng vùng. Các hiệu ứng tùy integration.

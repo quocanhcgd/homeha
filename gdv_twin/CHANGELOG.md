@@ -1,3 +1,8 @@
+## 6.1.2
+- Đọc supported_color_modes của HA để hiện dimmer dù đèn đang tắt.
+- Nút độ sáng 10/25/50/75/100%, ±5%; bảng màu RGB, chọn màu tùy ý; nhiệt độ màu theo dải hỗ trợ; hiệu ứng theo effect_list.
+- Kiểm tra khả năng và giá trị của entity trước khi gọi light.turn_on. Không thay đổi dữ liệu bố trí/quyền truy cập.
+
 ## 6.1.1
 - Gán hoặc đổi entity từ popup; lọc theo loại thiết bị, nút lưu liên kết riêng và lưu toàn bộ mạch cùng phòng.
 - Giữ lựa chọn ổn định khi cập nhật HA, hiển thị số entity và lỗi kết nối; không gửi lệnh trong demo.

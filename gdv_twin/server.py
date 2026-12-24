@@ -78,16 +78,44 @@ def save(data):
   tmp.write_text(json.dumps(data,ensure_ascii=False));os.replace(tmp,DATA/'layout.json')
 def states():
  response=core('states')
- fields={'friendly_name','brightness','temperature','current_temperature','hvac_modes','hvac_action','percentage','current_position','unit_of_measurement','device_class','supported_features','color_temp_kelvin','rgb_color'}
+ fields={'friendly_name','brightness','temperature','current_temperature','hvac_modes','hvac_action','percentage','current_position','unit_of_measurement','device_class','supported_features','supported_color_modes','color_mode','color_temp_kelvin','min_color_temp_kelvin','max_color_temp_kelvin','color_temp','min_mireds','max_mireds','rgb_color','effect','effect_list'}
  return [{'entity_id':s['entity_id'],'state':s['state'],'attributes':{k:v for k,v in s.get('attributes',{}).items() if k in fields}} for s in response if valid_entity(s.get('entity_id'))]
 def action(data):
  if not isinstance(data,dict):raise ValueError('Sai lệnh')
  eid=data.get('entity');op=data.get('action');v=data.get('value')
  if not valid_entity(eid) or eid not in {f['entity'] for f in layout()}:raise ValueError('Chỉ điều khiển entity đã lưu trong bản đồ')
  d=eid.split('.')[0];params={'entity_id':eid}
- allowed={'light':{'turn_on','turn_off','brightness'},'switch':{'turn_on','turn_off'},'fan':{'turn_on','turn_off','percentage'},'climate':{'turn_off','turn_on','temperature'},'cover':{'open_cover','close_cover','stop_cover','position'},'media_player':{'turn_on','turn_off'}}
+ allowed={'light':{'turn_on','turn_off','brightness','rgb_color','color_temp_kelvin','effect'},'switch':{'turn_on','turn_off'},'fan':{'turn_on','turn_off','percentage'},'climate':{'turn_off','turn_on','temperature'},'cover':{'open_cover','close_cover','stop_cover','position'},'media_player':{'turn_on','turn_off'}}
  if not isinstance(op,str) or op not in allowed.get(d,set()):raise ValueError('Lệnh không được hỗ trợ')
  service=op
+ if d=='light' and op in ('brightness','rgb_color','color_temp_kelvin','effect'):
+  # Verify current capability using only this already-mapped entity.
+  obj=core('states/'+eid)
+  if obj.get('state') in ('unknown','unavailable'):raise ValueError('Đèn hiện không khả dụng')
+  a=obj.get('attributes',{})
+  listed=a.get('supported_color_modes')
+  modes=set(listed) if isinstance(listed,list) else set()
+  rgb_modes={'rgb','rgbw','rgbww','hs','xy'}
+  features=a.get('supported_features',0)
+  if type(features) is not int:features=0
+  if op=='brightness':
+   if not (modes & (rgb_modes|{'brightness','color_temp','white'}) or not modes and (type(a.get('brightness')) in (int,float) or features&1)):raise ValueError('Đèn không hỗ trợ chỉnh độ sáng')
+  elif op=='rgb_color':
+   if not (modes & rgb_modes or not modes and isinstance(a.get('rgb_color'),list)):raise ValueError('Đèn không hỗ trợ đổi màu')
+   if not isinstance(v,list) or len(v)!=3 or any(type(x) is not int or not 0<=x<=255 for x in v):raise ValueError('Màu RGB không hợp lệ')
+   service='turn_on';params['rgb_color']=v
+  elif op=='color_temp_kelvin':
+   if not ('color_temp' in modes or not modes and (a.get('color_temp_kelvin') is not None or a.get('color_temp') is not None or features&2)):raise ValueError('Đèn không hỗ trợ nhiệt độ màu')
+   def number(x):return type(x) in (int,float) and math.isfinite(x) and x>0
+   lo=a.get('min_color_temp_kelvin');hi=a.get('max_color_temp_kelvin')
+   if not number(lo):lo=math.ceil(1_000_000/a['max_mireds']) if number(a.get('max_mireds')) else 1000
+   if not number(hi):hi=math.floor(1_000_000/a['min_mireds']) if number(a.get('min_mireds')) else 20000
+   if type(v) is not int or not max(1000,lo)<=v<=min(20000,hi):raise ValueError('Nhiệt độ màu ngoài dải hỗ trợ của đèn')
+   service='turn_on';params['color_temp_kelvin']=v
+  elif op=='effect':
+   effects=a.get('effect_list')
+   if not isinstance(v,str) or not v or len(v)>200 or not isinstance(effects,list) or v not in effects:raise ValueError('Hiệu ứng không nằm trong danh sách HA')
+   service='turn_on';params['effect']=v
  if op in ('brightness','percentage','position','temperature'):
   lo,hi=(16,32) if op=='temperature' else (0,100)
   if type(v) not in (int,float) or not math.isfinite(v) or not lo<=v<=hi:raise ValueError('Giá trị sai')
