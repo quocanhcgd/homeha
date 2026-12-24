@@ -1,5 +1,6 @@
 """Ingress-only, admin-validated GDV application. No generic proxy."""
 import http.server, json, os, secrets, re, threading, time, math
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 from urllib.request import Request, build_opener, ProxyHandler, HTTPRedirectHandler
 from urllib.parse import urlsplit
@@ -21,7 +22,14 @@ admin_cache=(0,set())
 def core(path,payload=None):
  if not TOKEN: raise RuntimeError('Core API chưa sẵn sàng')
  req=Request(BASE+path,data=None if payload is None else json.dumps(payload).encode(),headers={'Authorization':'Bearer '+TOKEN,'Content-Type':'application/json'})
- with opener.open(req,timeout=8) as r:return json.loads(r.read(4_000_000))
+ try:
+  with opener.open(req,timeout=15) as r:
+   body=r.read(64_000_001)
+   if len(body)>64_000_000:raise RuntimeError('Dữ liệu Core API quá lớn (>64 MB)')
+   return json.loads(body)
+ except HTTPError as e:raise RuntimeError('Core API HTTP '+str(e.code)) from None
+ except URLError:raise RuntimeError('Không kết nối được Core API') from None
+ except json.JSONDecodeError:raise RuntimeError('Core API trả JSON không hợp lệ') from None
 def admins():
  global admin_cache
  with LOCK:
@@ -120,7 +128,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
      action(obj);return self.send(200,{'ok':True})
    return self.send(404,{'error':'Không tìm thấy'})
   except (ValueError,TypeError,KeyError) as e:return self.send(400,{'error':str(e)})
-  except Exception:return self.send(503,{'error':'HA hoặc dữ liệu chưa sẵn sàng'})
+  except RuntimeError as e:return self.send(503,{'error':str(e)})
+  except Exception as e:
+   print('GDV API error:',type(e).__name__,flush=True)
+   return self.send(503,{'error':'HA hoặc dữ liệu chưa sẵn sàng ('+type(e).__name__+')'})
  def do_GET(self):self.route()
  def do_POST(self):self.route(True)
 if __name__=='__main__':

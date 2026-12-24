@@ -9,3 +9,6 @@ Bản thử nghiệm đầu: kiểm tra cấu hình, cú pháp JS, các quy tắ
 
 ## V6.1 - nút chạm và popup theo phòng
 Chạm vào tên phòng hoặc vùng sàn trên mô hình để mở bảng thiết bị; cũng có thể bấm nút phòng ở cột bên. Các vật thể dùng cùng entity được gộp thành một thẻ, các vật thể chưa gán được gộp theo mạch. Bật/tắt, mở/dừng/đóng và các mức phần trăm tiêu chuẩn (khi entity hỗ trợ), nhiệt độ +/- thay cho thanh kéo. Chưa gán chỉ mô phỏng; mất kết nối không điều khiển. Đóng popup bằng X hoặc Escape. Chỉnh sửa bố trí vẫn dùng giao diện cũ; dữ liệu /data/layout.json được giữ nguyên. Chạm vùng sàn sử dụng phép chiếu mặt phẳng, ở góc nghiêng và trên đồ nội thất có thể phải chọn tên phòng để chính xác.
+
+## V6.1.1 — Gán thiết bị thật
+Mở ứng dụng trong Home Assistant, xem trạng thái **HA online** cùng số entity. Nhấn phòng → Gán thiết bị HA / Đổi liên kết HA trên thẻ → tìm tên hoặc entity_id → chọn entity → Lưu liên kết thiết bị này hoặc Gán và lưu cho toàn bộ mạch (cùng phòng). Nếu đang có chỉnh sửa bố trí khác, ứng dụng hỏi xác nhận trước khi lưu cùng. Danh sách lọc theo loại tương thích, ví dụ đèn nhận cả light.* và switch.*. Trong demo/offline không lưu được liên kết thực. Bấm Làm mới kết nối HA, xem thông báo lỗi cụ thể; khi cần báo lỗi, gửi ảnh vùng trạng thái và log của add-on (không gửi token). Giữ nguyên quyền Ingress, cấu hình và dữ liệu hiện có.
